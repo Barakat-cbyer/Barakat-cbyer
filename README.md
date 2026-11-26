@@ -23,5 +23,4 @@ I use my home SOC lab to investigate security alerts, trace them back to the log
 
 Email: barakatabdulgaffar@gmail.com
 
-
 Linkedln: https://www.linkedin.com/in/abdulgaffar-barakat-05ba5034b
